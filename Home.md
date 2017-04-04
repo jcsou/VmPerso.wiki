@@ -14,6 +14,9 @@ root@rescue-pro:/mnt/sdb1# cat ./root/scriptinstall.sh
 * yum install jenkins
 > Answer y
 
+* firewall-cmd --zone=public --add-port=8080/tcp --permanent
+* firewall-cmd --reload
+
 ## jenkins management
 * echo service jenkins start/stop/restart
 * echo chkconfig jenkins on
