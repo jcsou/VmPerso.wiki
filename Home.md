@@ -27,6 +27,6 @@ echo connecter a IHM jenkins et setuppé installation.
 ## Apache Server
 * yum -y install httpd
 * systemctl start httpd
-#Be sure that Apache starts at boot:  systemctl enable httpd
+### Be sure that Apache starts at boot:  systemctl enable httpd
 * systemctl status httpd
 * systemctl stop httpd
