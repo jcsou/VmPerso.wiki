@@ -15,8 +15,8 @@ root@rescue-pro:/mnt/sdb1# cat ./root/scriptinstall.sh
 > Answer y
 
 ## jenkins management
-*echo service jenkins start/stop/restart
-*echo chkconfig jenkins on
+* echo service jenkins start/stop/restart
+* echo chkconfig jenkins on
 
 ## access jenkins
 http://host:8080/
